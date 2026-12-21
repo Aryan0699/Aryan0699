@@ -4,14 +4,14 @@
 
 I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in building **backend infrastructure**, **agentic AI systems**, and **scalable, production-grade platforms**.
 
-- 🧠 Worked on **Agentic AI**, multi-agent coordination, and LLM-driven systems
-- ⚙️ Strong inclination toward **backend engineering, streaming systems, and system design**  
-- 🏆 **Inter IIT Tech Meet 14.0 – Gold Medal** (Pathway Problem Statement)  
-- 📈 I enjoy working close to **real-world constraints**: latency, throughput, observability, and reliability  
+- Worked on **Agentic AI**, multi-agent coordination, and LLM-driven systems
+- Strong inclination toward **backend engineering, streaming systems, and system design**  
+- **Inter IIT Tech Meet 14.0 – Gold Medal** (Pathway Problem Statement)  
+- I enjoy working close to **real-world constraints**: latency, throughput, observability, and reliability  
 
 ---
 
-## 🚀 Technical Interests
+## Technical Interests
 
 - Agentic & Multi-Agent Systems  
 - Backend & Distributed Systems  
@@ -20,7 +20,7 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### 💻 Programming Languages
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
@@ -29,7 +29,7 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-### ⚙️ Backend & Systems
+### Backend & Systems
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask)
@@ -38,21 +38,21 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 ![WebSockets](https://img.shields.io/badge/WebSockets-4A90E2?style=flat)
 ![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff&style=flat)
 
-### 🤖 Agentic AI & ML Systems
+### Agentic AI & ML Systems
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-blue)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Agentic-blue)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented-green)
 ![Vector DB](https://img.shields.io/badge/Vector%20Databases-ML-orange)
 ![SHAP](https://img.shields.io/badge/SHAP-Explainability-yellow)
 
-### 🗄️ Databases & Graph Systems
+### Databases & Graph Systems
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white)
 ![MySQL](https://img.shields.io/badge/Mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
 
-### 🔍 Developer Tools & Observability
+### Developer Tools & Observability
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
@@ -60,7 +60,7 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-### 🎨 Frontend Technologies
+### Frontend Technologies
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
@@ -96,17 +96,17 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 
 ## 📚 Currently Focusing On
 
-- 🧩 **Data Structures & Algorithms**  
-- 🏗️ **System Design** fundamentals  
-- 🌐 **Networking & Distributed Systems**  
-- ⚙️ **DevOps**, containerization, and infra-level thinking  
+- **Data Structures & Algorithms**  
+- **System Design** fundamentals  
+- **Networking & Distributed Systems**  
+- **DevOps**, containerization, and infra-level thinking  
 ---
 
 ## 🤝 Connect With Me
 
-- 💼 **LinkedIn**: https://www.linkedin.com/in/aryan-jain-771a9733b/  
-- 🧠 **LeetCode**: https://leetcode.com/u/Aryan_Jain26/
-- 📧 **Email**: aryanjain26006@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/aryan-jain-771a9733b/  
+- **LeetCode**: https://leetcode.com/u/Aryan_Jain26/
+- **Email**: aryanjain26006@gmail.com
 
 
 ---
@@ -116,6 +116,6 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
   <img src="https://raw.githubusercontent.com/Aryan0699/Aryan0699/output/github-snake-dark.svg" />
 </p>
 
-> *I enjoy building systems that don’t just work — but keep working under scale, failures, and real-world constraints.*
+> *I enjoy building systems that don’t just work - but keep working under scale, failures, and real-world constraints.*
 
 
