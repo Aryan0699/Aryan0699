@@ -113,7 +113,7 @@ I'm a **B.Tech Computer Science student at IIT Jodhpur**, deeply interested in b
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aryan0699/Aryan0699/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Aryan0699/Aryan0699/refs/heads/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" />
 </p>
 
 > *I enjoy building systems that don’t just work - but keep working under scale, failures, and real-world constraints.*
